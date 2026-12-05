@@ -12,11 +12,11 @@ public class Buttons : MonoBehaviour
 
     public void OpenLevels()
     {
-        Debug.Log("Levels opened!");
+        SceneManager.LoadScene("Level selection");
     }
 
     public void Credits()
     {
-        Debug.Log("Credits");
+        SceneManager.LoadScene("Credits");
     }
 }

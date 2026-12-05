@@ -13,11 +13,13 @@ public class PlayerJump : MonoBehaviour
     public LayerMask groundLayer;
 
     private Rigidbody2D rb;
+    private Animator anim;
     private bool isGrounded;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        anim = GetComponentInChildren<Animator>();
     }
 
     void Update()
@@ -33,15 +35,12 @@ public class PlayerJump : MonoBehaviour
         {
             rb.velocity = new Vector2(rb.velocity.x, rb.velocity.y * jumpCutMultiplier);
         }
-        if (Input.GetKeyDown(KeyCode.W))
-        {
-            Debug.Log("W pressed! isGrounded = " + isGrounded);
-        }
     }
 
     void Jump()
     {
         rb.velocity = new Vector2(rb.velocity.x, jumpForce);
+        anim.SetTrigger("Jump");
     }
 
     void OnDrawGizmosSelected()
@@ -50,5 +49,4 @@ public class PlayerJump : MonoBehaviour
         Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(groundCheck.position, checkRadius);
     }
-
 }

@@ -6,7 +6,7 @@ public class PlayerMovement : MonoBehaviour
 {
     public float moveSpeed = 5f;
     private Rigidbody2D rb;
-    private Vector2 moveInput;
+    private float moveInputX;
 
     void Start()
     {
@@ -15,11 +15,11 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        moveInput.x = Input.GetAxisRaw("Horizontal");
+        moveInputX = Input.GetAxisRaw("Horizontal");
     }
 
     void FixedUpdate()
     {
-        rb.velocity = moveInput * moveSpeed;
+        rb.velocity = new Vector2(moveInputX * moveSpeed, rb.velocity.y);
     }
 }

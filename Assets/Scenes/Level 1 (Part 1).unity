@@ -607,7 +607,7 @@ BoxCollider2D:
   m_GameObject: {fileID: 927360449}
   m_Enabled: 1
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 4693e87dcd47279488602b0e57df1da8, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -789,7 +789,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2a9fa58b6f14f3c44a36c4f3622e7e0b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  jumpForce: 348.9
+  jumpForce: 10
   jumpCutMultiplier: 0.5
   groundCheck: {fileID: 1924818727}
   checkRadius: 0.2

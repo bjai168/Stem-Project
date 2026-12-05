@@ -10,7 +10,7 @@ namespace FantasyBattlegroundsPixelArtOriginal
         public bool smoothCamera = true;
         public bool lockVerticalAxis = false;
         public bool lockCameraSize = false;
-        public float cameraSize = 5f;
+        public float cameraSize = 1f;
 
         private void Start()
         {
